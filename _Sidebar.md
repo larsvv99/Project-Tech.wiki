@@ -1,0 +1,28 @@
+# Concept
+[Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept)
+* Target Audience
+* Job Stories
+* Requirements
+* Design and Styling
+* Interface
+
+# Configuration
+* Version Control
+* Local Dev Environment
+* Linters and Standards
+* Deployment
+
+# Server-side
+* Templating engine
+* Application structure
+* Database structure
+
+# Client-side
+* Progressive Enhancement
+* API's research
+* Client-side Component
+
+# Meta
+* Feedback
+* Process
+* Resources
