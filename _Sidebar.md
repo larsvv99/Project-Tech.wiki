@@ -1,8 +1,8 @@
 # Concept
 * [Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept)
-* Target Audience
+* [Target Audience](https://github.com/larsvv99/Project-Tech/wiki/Concept#doelgroep)
 * [Job stories](https://github.com/larsvv99/Project-Tech/wiki/Concept#jobuser-story)
-* Requirements
+* [Requirements](https://github.com/larsvv99/Project-Tech/wiki/Concept#requirements)
 * Design and Styling
 * Interface
 
