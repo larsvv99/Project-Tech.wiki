@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/larsvv99/Project-Tech/wiki/Concept#doelgroep)
 * [Job stories](https://github.com/larsvv99/Project-Tech/wiki/Concept#jobuser-story)
 * [Requirements](https://github.com/larsvv99/Project-Tech/wiki/Concept#requirements)
-* Design and Styling
+* [Design and Styling](https://github.com/larsvv99/Project-Tech/wiki/Concept#stijlgids)
 * Interface
 
 # Configuration
