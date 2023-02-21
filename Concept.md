@@ -33,6 +33,13 @@ Wanneer deze app in gebruik is door andere kookliefhebbers, wil ik een filtersys
 
 ## Schetsen
 
+## Stijlgids
+![Stijlgids](https://user-images.githubusercontent.com/112852815/220383638-e6fccef0-4f79-4ab2-bcaa-84c25d3b37df.jpg)
+
 ## Requirements
+De requirements 
+* 
 
 ## Wireframes
+![Fooduo Filtering](https://user-images.githubusercontent.com/112852815/220399038-d29cf5bd-fbc6-4c34-af33-5fde821e69c0.png)
+
