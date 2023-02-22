@@ -28,8 +28,25 @@ Ik vind de manier van coderen in Pug onoverzichtelijk, hierdoor kies ik niet voo
 
 
 ### EJS
-Ten opzichte van Pug moet je bij EJS gebruiken maken van verschillende 
+Ten opzichte van Pug wordt EJS gewoon geschreven in een .ejs-bestand in dit bestand kun je html met ejs code combineren. Om ejs te kunnen schrijven gebruik je de volgende karakters om dat aan te duiden: `<%= %>`. Dit vind ik ten opzichte veel duidelijker dan Pug je hebt hierin duidelijke regels om ejs te kunnen coderen en je blijft in 1 document werken.
+
+Verschillende features van ejs
+* Control flow with <% %>
+* Escaped output with <%= %> (escape function configurable)
+* Unescaped raw output with <%- %>
+* Newline-trim mode ('newline slurping') with -%> ending tag
+* Whitespace-trim mode (slurp all whitespace) for control flow with <%_ _%>
+* Custom delimiters (e.g. [? ?] instead of <% %>)
+* Includes
+* Client-side support
+* Static caching of intermediate JavaScript
+* Static caching of templates
+* Complies with the [Express](http://expressjs.com/) view system
 
 ### HBS
+In vergelijking tot ejs maakt hbs gebruik van dubbele accolades om de hbs code in te schrijven. In plaats van `<%= %>` is het bij hbs `{{ }}` en het bestandstype is .hbs.
+
+Partials die je gebruikt van je directory zijn gebaseerd op de bestandsnaam, bijvoorbeeld filter.html wordt `{{> template}}`
 
 ## Gekozen templating engine
+Ik heb zelf gekozen voor Handlebars(HBS) allereerst omdat ik deze templating engine het meest overzichtelijk eruit vind zien. Daarnaast werkt de docent die backend geeft ook met handlebars en weet hij hier het meest van af. Omdat ik nog al een grote stap moet maken met Project-Tech qua alle stof en coderen lijkt het mij verstandig om daarom voor handlebars te kiezen zodat ik vragen kan stellen als ik er niet uit kom.
