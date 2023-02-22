@@ -13,7 +13,7 @@
 * Deployment
 
 # Server-side
-* Templating engine
+* [Templating engine](https://github.com/larsvv99/Project-Tech/wiki#templating)
 * Application structure
 * Database structure
 
