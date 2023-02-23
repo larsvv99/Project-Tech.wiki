@@ -21,9 +21,17 @@ Bij beide gevallen heb je drie uitkomsten:
 * Een error callback wanneer de locatie onsuccesvol is ontvangen.
 * Een optioneel object die ervoor zorgt dat je opties krijgt met de verkregen locatie.
 
+### Vibration API
+Ook de vibration API zou misschien een toevoeging kunnen zijn bij mijn feature. De API zegt het eigenlijk al het zorgt ervoor dat het apparaat trilt. De trillingen worden vertaald als een patroon van aan/uit pulsen die variëren in lengte. Deze lengtes worden bepaald door milliseconden.
+
+Om deze API aan te roepen gebruik je `Navigator.vibrate()`
+
+Een enkele vibratie van 2 seconden krijg je door de volgende code:
+`window.navigator.vibrate(200);` of `window.navigator.vibrate([200]);`
+
+Wanneer je een vibratie patroon wilt coderen gebruik je:
+`window.navigator.vibrate([200, 100, 200]);`
+Dit zorgt ervoor dat je een patroon creëert die 2 seconden trilt 1 seconde stopt en dan weer 2 seconden trilt.
 
 ###
 
-###
-
-###
