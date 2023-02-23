@@ -33,5 +33,12 @@ Wanneer je een vibratie patroon wilt coderen gebruik je:
 `window.navigator.vibrate([200, 100, 200]);`
 Dit zorgt ervoor dat je een patroon creëert die 2 seconden trilt 1 seconde stopt en dan weer 2 seconden trilt.
 
-###
+### Local Font Access API
+De Local Font Access API geeft toegang tot de gebruikers locale geïnstalleerde fonts. Dit betreft ook de stylen, families en de raw bytes van de onderliggende font bestanden.
+
+`window.queryLocalFonts()` is de methode die de toegang geeft van een array vol lokaal geïnstalleerde fonts. 
+
+Deze API is er voor ontworpen zodat enkel de benodigde data nodig is om de problemen op te lossen. Dit is wegens privacy redenen, daarom moet een gebruiker ook toegang geven voor deze API. 
+
+
 
