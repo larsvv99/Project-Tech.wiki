@@ -9,7 +9,7 @@
 # Configuration
 * [Version Control](https://github.com/larsvv99/Project-Tech/wiki/Git#versiebeheer)
 * [Local Dev Environment](https://github.com/larsvv99/Project-Tech/wiki/Local#local-dev-environment)
-* Linters and Standards
+* [Linters and Standards](https://github.com/larsvv99/Project-Tech/wiki/Linters#linters)
 * Deployment
 
 # Server-side
