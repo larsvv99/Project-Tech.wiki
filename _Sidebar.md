@@ -7,7 +7,7 @@
 * Interface
 
 # Configuration
-* Version Control
+* [Version Control](https://github.com/larsvv99/Project-Tech/wiki/Git#versiebeheer)
 * Local Dev Environment
 * Linters and Standards
 * Deployment
