@@ -17,6 +17,19 @@ Zodra je met git werkt moeten er afspraken gemaakt worden over hoe je een commit
 * Gebruik tot 72 karakters voor de body
 * Gebruik de body om uit te leggen wat en waarom ipv hoe
 
+# Versiebeheer
+
+Versie beheer is een van de belangrijkste aspecten tijdens het coderen. Wanneer je dit niet goed bijhoudt en de code plotseling niet meer werkt kan je dus niet terugvallen op een moment wanneer de code nog wel werkte. 
+
+Ik maak geen gebruik van verschillende branches voor verschillende features, maar daarentegen houd ik wel mijn versiebeheer goed bij. Bij elke kleine wijziging die ik doe zorg ik ervoor dat ik een commit maak. Wel na afloop, niet letterlijk na elke wijziging, maar na elke sessie. De manier waarop ik eerst mijn commit messages schreef was slordig en onoverzichtelijk aangezien ik nog onwetend was. Nu ik daarover geleerd heb in een artikel schrijf ik de commit messages zoals hierboven.
+
+Ook de manier van het committen en pushen is in de loop veranderd, eerst was ik nog onkundig met de commandline dus maakte ik de commits op Github zelf. Nu ik de commandline eenmaal een beetje door heb doe ik dat nu op deze manier.
+
+Tijdens het aanmaken van mijn Github liep ik tegen een aantal dingen aan zoals dat ik zelf een mapje aanmaakte waardoor ik dus in het verkeerde mapje alles uitvoerde. Uiteindelijk kwam ik daarachter en heb ik mijn Github gelinkt door middel van een personal access code. Ik tot nu toe geen merging conflicts gehad.
+
+
+
+
 
 
 
