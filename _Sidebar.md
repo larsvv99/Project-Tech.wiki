@@ -8,7 +8,7 @@
 
 # Configuration
 * [Version Control](https://github.com/larsvv99/Project-Tech/wiki/Git#versiebeheer)
-* Local Dev Environment
+* [Local Dev Environment](https://github.com/larsvv99/Project-Tech/wiki/Local#local-dev-environment)
 * Linters and Standards
 * Deployment
 
