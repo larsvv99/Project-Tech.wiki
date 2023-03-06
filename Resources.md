@@ -26,14 +26,16 @@
 ## Interface
 
 ## Linters
+* http://csslint.net/
+* https://eslint.org/
+* https://www.uplers.com/blog/front-end-linting-tools-for-web-development/
+* https://www.youtube.com/watch?v=ZuDIXV94Z1w&t=396s
 
 ## Local
 
 ## Process
 
 ## Requirements
-
-## Resources
 
 ## Story
 
