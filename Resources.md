@@ -43,3 +43,11 @@
 ## Structure
 
 ## Templating
+* https://github.com/pugjs/pug
+* https://www.youtube.com/watch?v=CBzzqqhNjjs&t=294s
+* https://www.youtube.com/watch?v=kt3cEjjkCZA&t=1932s
+* https://github.com/mde/ejs
+* https://www.youtube.com/watch?v=VM-2xSaDxJc&t=361s
+* https://github.com/express-handlebars/express-handlebars
+* https://www.youtube.com/watch?v=4HuAnM6b2d8
+* https://www.youtube.com/watch?v=NaUHlG-Q0vg
