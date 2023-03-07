@@ -18,7 +18,7 @@
 * Database structure
 
 # Client-side
-* Progressive Enhancement
+* [Progressive Enhancement](https://github.com/larsvv99/Project-Tech/wiki/Enhancement#progressive-enhancement)
 * [API's research](https://github.com/larsvv99/Project-Tech/wiki/Api#onderzoek-verschillende-apis)
 * Client-side Component
 
