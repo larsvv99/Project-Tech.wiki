@@ -25,4 +25,4 @@
 # Meta
 * Feedback
 * Process
-* Resources
+* [Resources](https://github.com/larsvv99/Project-Tech/wiki/Resources#resources)
