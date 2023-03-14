@@ -23,9 +23,11 @@
 ## Enhancement
 
 ## Feedback
+https://toetsrevolutie.nl/?p=921
 
 ## Git
 * https://cbea.ms/git-commit/
+* https://axxius.nl/waarde-versiebeheer/
 
 ## Interface
 
