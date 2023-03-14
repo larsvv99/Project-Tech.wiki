@@ -15,7 +15,7 @@
 ## Concept
 
 ## Database
-
+* https://www.oracle.com/nl/database/what-is-database/
 ## Deployment
 
 ## Design
