@@ -11,28 +11,5 @@ Tijdens het brainstormen ben ik aan de slag gegaan met het onderwerp eten. Eten 
 ## Stijlgids
 ![Stijlgids](https://user-images.githubusercontent.com/112852815/220383638-e6fccef0-4f79-4ab2-bcaa-84c25d3b37df.jpg)
 
-## Requirements
-**Must have:**
-* Er moet een filtersysteem aanwezig zijn.
-* De gebruiker moet kunnen filteren op minimaal 2 eigenschappen.
-* De filterfunctie moet werkend zijn (ook met alleen html).
-* De gefilterde personen moeten weergegeven kunnen worden.
-* De gebruiker een overzicht krijgen van alle gefilterde personen.
-* De gebruiker moet telkens terug kunnen gaan naar waar hij vandaan kwam.
 
-
-**Should have:**
-* De gebruiker moet zichzelf kunnen toevoegen in de database.
-* De filters moeten vanuit een database worden gegenereerd.
-* De webapp moet responsive zijn.
-
-
-**Could have:**
-* De gebruiker zou zichzelf kunnen verwijderen uit de database.
-* De gebruiker zou iemand kunnen liken of disliken.
-* De gebruiker zou op meerdere filters kunnen toevoegen.
-* De gebruiker zou live kunnen filteren.
-
-## Wireframes
-![Fooduo Filtering](https://user-images.githubusercontent.com/112852815/220399038-d29cf5bd-fbc6-4c34-af33-5fde821e69c0.png)
 
