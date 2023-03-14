@@ -1,5 +1,3 @@
-# Concept
-
 ## Brainstorm
 Tijdens het brainstormen ben ik aan de slag gegaan met het onderwerp eten. Eten vind ik zelf namelijk leuk, zowel om te koken als het lekkere eten. Eten kan mijn dag goed maken. Daarvoor ben ik gaan bedenken hoe mensen nou gematcht kunnen worden op eten.
 ![Brainstorm](https://user-images.githubusercontent.com/112852815/219865764-00ba73b4-8392-43f9-9b4f-9d1fa359f066.jpg)
