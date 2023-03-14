@@ -16,6 +16,8 @@ Zodra je met git werkt moeten er afspraken gemaakt worden over hoe je een commit
 * Schrijf de onderwerpen op als bevelen
 * Gebruik tot 72 karakters voor de body
 * Gebruik de body om uit te leggen wat en waarom ipv hoe
+![image](https://user-images.githubusercontent.com/112852815/225160579-5000beaf-3d22-428b-8d71-e9e08b4cb5be.png)
+
 
 ## Versiebeheer
 
