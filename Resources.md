@@ -17,6 +17,7 @@
 ## Database
 * https://www.oracle.com/nl/database/what-is-database/
 * https://nl.wikipedia.org/wiki/MongoDB
+https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/#:~:text=Mongoose%20is%20an%20Object%20Data,of%20those%20objects%20in%20MongoDB.
 ## Deployment
 
 ## Design
