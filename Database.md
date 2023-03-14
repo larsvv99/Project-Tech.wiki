@@ -8,6 +8,8 @@ Mongoose is een object-document mapper (ODM) voor Node.js en MongoDB. Het biedt 
 
 
 ## Database Fooduo
+![Structuur_MongoDB](https://user-images.githubusercontent.com/112852815/225166957-31fb843e-d5c2-401b-a791-feba7a12cdee.jpg)
+
 ### Collections
 Ik heb meerdere collections die ik gebruik voor de webapp Fooduo:
 
