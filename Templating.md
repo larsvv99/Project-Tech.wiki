@@ -43,10 +43,13 @@ Verschillende features van ejs
 * Static caching of templates
 * Complies with the [Express](http://expressjs.com/) view system
 
-### HBS
+### (Express) HBS
 In vergelijking tot ejs maakt hbs gebruik van dubbele accolades om de hbs code in te schrijven. In plaats van `<%= %>` is het bij hbs `{{ }}` en het bestandstype is .hbs.
 
-Partials die je gebruikt van je directory zijn gebaseerd op de bestandsnaam, bijvoorbeeld filter.html wordt `{{> template}}`
+Partials die je gebruikt van je directory zijn gebaseerd op de bestandsnaam, bijvoorbeeld filter.html wordt `{{> template}}` die partials kan je vervolgens in een {{#each voorbeeld}} en herhaalt de partial zich totdat each geen gegevens meer ontvangt van de benoemde data. In dit geval is dat nu voorbeeld. 
+<img width="782" alt="Scherm­afbeelding 2023-03-14 om 11 46 23" src="https://user-images.githubusercontent.com/112852815/224977237-8086bcca-f5bc-4140-b398-404aa343514d.png">
 
 ## Gekozen templating engine
-Ik heb zelf gekozen voor Handlebars(HBS) allereerst omdat ik deze templating engine het meest overzichtelijk eruit vind zien. Daarnaast werkt de docent die backend geeft ook met handlebars en weet hij hier het meest van af. Omdat ik nog al een grote stap moet maken met Project-Tech qua alle stof en coderen lijkt het mij verstandig om daarom voor handlebars te kiezen zodat ik vragen kan stellen als ik er niet uit kom.
+Ik heb zelf gekozen voor Express Handlebars(HBS) allereerst omdat ik deze templating engine het meest overzichtelijk eruit vind zien. Daarnaast werkt de docent die backend geeft ook met handlebars en weet hij hier het meest van af. Omdat ik nog al een grote stap moet maken met Project-Tech qua alle stof en coderen lijkt het mij verstandig om daarom voor handlebars te kiezen zodat ik vragen kan stellen als ik er niet uit kom.
+
+![image](https://user-images.githubusercontent.com/112852815/224978122-a876df97-002a-4275-adb1-2a5755255477.png)
