@@ -22,6 +22,6 @@ Aangezien de foutmeldingen een beetje weggestopt zijn en dus ruimte in beslag ne
 ## CSSLint
 CSSLint is een online linter waarin je je CSS plakt en het vervolgens controleert. Ook zou je deze linter kunnen intrigeren in jou systeem omdat het een commandline interface heeft.
 
-#Formatters
+## Formatters
 Voor de Formatters gebruik ik de formatters van Visual Studio Code zelf. Zowel bij het opslaan als het plakken heb ik een formatter aanstaan zodat het gestructureerd blijft. Eigenlijk heb ik nog geen formatter nodig nu ik nog alleen werk aangezien ik zelf al best wel een pietje precies ben en het dus al goed structureer. Toch heb ik wel de formatters van Visual Studio Code aanstaan ook voor het verbeteren van mijn code met de linter ESlint. Als ik in een groep zou werken zou ik hiervoor altijd gebruik maken van Formatters aangezien iedereen dan hetzelfde te werk gaat. Zo hou je de code gestructureerd en consistent.
 
