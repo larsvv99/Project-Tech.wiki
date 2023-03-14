@@ -2,15 +2,6 @@
 Tijdens het brainstormen ben ik aan de slag gegaan met het onderwerp eten. Eten vind ik zelf namelijk leuk, zowel om te koken als het lekkere eten. Eten kan mijn dag goed maken. Daarvoor ben ik gaan bedenken hoe mensen nou gematcht kunnen worden op eten.
 ![Brainstorm](https://user-images.githubusercontent.com/112852815/219865764-00ba73b4-8392-43f9-9b4f-9d1fa359f066.jpg)
 
-## Jobstories
-* Wanneer ik op de site kom dat wil ik mijzelf kunnen registreren zodat ik een account heb voor de webapp.
-* Wanneer ik op de site kom wil ik inloggen zodat ik mijn account kan gebruiken.
-* Wanneer ik een leuk iemand heb gevonden wil ik de persoon kunnen liken zodat ik een match krijg. 
-* Wanneer ik een match heb met iemand wil ik met die persoon kunnen chatten om hem of haar te leren kennen.
-* Wanneer ik iemand wil zoeken wil ik kunnen filteren op eigenschappen om zo mijn ideale match te vinden.
-* Wanneer ik iemand heb geliked wil ik een overzicht krijgen van wie ik allemaal geliked heb.
-* Wanneer ik mijn klaar ben met deze app wil ik mijzelf kunnen verwijderen uit de database.
-
 ## Moodboard
 
 ![Moodboard](https://user-images.githubusercontent.com/112852815/219865794-05a5f33e-09e0-4e00-9e2b-32860088ad89.jpg)
