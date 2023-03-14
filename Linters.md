@@ -13,6 +13,7 @@ ESlint is voor het controleren van je Javascript. Je kan hierbij eigen regels aa
 * afsluiten met ;
 
 De fouten worden door ESlint als je deze extensie toevoegt aan je Visual Studio Code hetzelfde weergegeven als de linter van Visual Studio Code zelf.
+
 <img width="520" alt="Scherm­afbeelding 2023-03-14 om 11 38 13" src="https://user-images.githubusercontent.com/112852815/224976182-ce14ec1f-080b-4428-bbfc-3567b4913989.png">
 
 Aangezien de foutmeldingen een beetje weggestopt zijn en dus ruimte in beslag neem om deze open te klappen, maak ik gebruik van Error lens een andere extensie in VSC die ervoor zorgt dat de foutmeldingen op dezelfde regel van de fout worden weergegeven. Over het algemeen heel handig aangezien je gelijk ziet waar je fout zit. Het kan een beetje storend worden wanneer er veel foutmeldingen zijn, maar goed de fouten moeten alsnog worden opgelost.
