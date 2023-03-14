@@ -17,15 +17,14 @@ De kookliefhebbers zegt het eigenlijk al, houden ervan om in de keuken aan de sl
 **Eetliefhebbers**
 Dan heb je nog de eetliefhebbers, ze houden eigenlijk niet zoveel van koken, maar houden wel van het gezellig tafelen en het samen uiteten gaan. Het liefst liggen ze een beetje op 1 lijn met de ander qua eten waardoor het gemakkelijk kiezen is waar ze willen eten.
 
-## Job/user story
-
-**Jobstory**
-
-Als kookliefhebber, wil ik een matching app maken die ervoor zorgt dat mensen bij elkaar komen door eten.
-
-**Userstory**
-
-Wanneer deze app in gebruik is door andere kookliefhebbers, wil ik een filtersysteem gebruiken zodat de gebruikers een match kunnen vinden om mee uiteten te gaan of te koken.
+## Jobstories
+* Wanneer ik op de site kom dat wil ik mijzelf kunnen registreren zodat ik een account heb voor de webapp.
+* Wanneer ik op de site kom wil ik inloggen zodat ik mijn account kan gebruiken.
+* Wanneer ik een leuk iemand heb gevonden wil ik de persoon kunnen liken zodat ik een match krijg. 
+* Wanneer ik een match heb met iemand wil ik met die persoon kunnen chatten om hem of haar te leren kennen.
+* Wanneer ik iemand wil zoeken wil ik kunnen filteren op eigenschappen om zo mijn ideale match te vinden.
+* Wanneer ik iemand heb geliked wil ik een overzicht krijgen van wie ik allemaal geliked heb.
+* Wanneer ik mijn klaar ben met deze app wil ik mijzelf kunnen verwijderen uit de database.
 
 ## Moodboard
 
