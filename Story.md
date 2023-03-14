@@ -8,7 +8,7 @@
 * Wanneer ik mijn klaar ben met deze app wil ik mijzelf kunnen verwijderen uit de database zodat ik niet meer te vinden ben.
 
 ## Definitieve jobstory
-De jobstory waar ik uiteindelijk voor gekozen heb is: Wanneer ik iemand wil zoeken wil ik kunnen filteren op eigenschappen zodat ik mijn ideale match te vind.
+De jobstory waar ik uiteindelijk voor gekozen heb is: **Wanneer ik iemand wil zoeken wil ik kunnen filteren op eigenschappen zodat ik mijn ideale match te vind.**
 
 Ik heb voor deze functie gekozen aangezien ik dit een van de belangrijkste aspecten vind van dit concept. Je gaat tenslotte opzoek naar jouw eigen voorkeuren. Je wilt namelijk iemand vinden waar jij eventueel wat mee wilt gaan doen, tenminste dat is het doel. Om dit te kunnen bereiken is het handig als je een filterfunctie hebt om zo de resultaten te beperken tot een selectief groepje waaruit je dus meer kan krijgt om jouw ideale match te vinden. 
 
