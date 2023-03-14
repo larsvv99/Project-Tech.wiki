@@ -40,9 +40,9 @@
 ## Process
 
 ## Requirements
-https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
+* https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
 ## Story
-https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+* https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 ## Structure
 
 ## Templating
