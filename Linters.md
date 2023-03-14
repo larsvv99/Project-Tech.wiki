@@ -1,4 +1,3 @@
-# Linters
 Een linter controleert je code inhoudelijk, als er iets inhoudelijk niet klopt geeft hij waarschuwingen. Hierdoor wordt de kans kleiner dat je fouten maakt.
 
 ## Linter Visual Studio Code
