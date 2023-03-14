@@ -39,7 +39,7 @@
 ## Requirements
 
 ## Story
-
+https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 ## Structure
 
 ## Templating
