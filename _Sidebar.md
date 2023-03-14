@@ -1,7 +1,7 @@
 # Concept
-* [Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept) 💡
-* [Target Audience](https://github.com/larsvv99/Project-Tech/wiki/Concept#doelgroep) 👬
-* [Job stories](https://github.com/larsvv99/Project-Tech/wiki/Concept#jobuser-story) 📖
+* [Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept-%F0%9F%92%A1) 💡
+* [Target Audience](https://github.com/larsvv99/Project-Tech/wiki/Audience) 👬
+* [Job stories](https://github.com/larsvv99/Project-Tech/wiki/Story) 📖
 * [Requirements](https://github.com/larsvv99/Project-Tech/wiki/Concept#requirements) 🛠️
 * [Design and Styling](https://github.com/larsvv99/Project-Tech/wiki/Concept#stijlgids) 🖌️
 * Interface 🖥️
