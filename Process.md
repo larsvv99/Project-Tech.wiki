@@ -20,18 +20,23 @@ Ik merkte dat ik moeite had met het gebruiken van de commandline en de kennis hi
 
 ## Week 3
 ### Wat heb ik gedaan?
-In week 3 
+In week 3 kwam de introductie met routes en templating engines we moesten onderzoek doen naar verschillende templating engines. Ook kregen we les voor het gebruiken van formatters, linters en de local dev environment. Uiteindelijk heb ik gekozen voor handlebars.
+
 ### Wat ging er goed?
+Mijn motivatie was goed en kreeg de programma’s steeds beter op een rijtje, zo had ik geen moeite meer met committen & pushen en de onderzoek en lessen kon ik steeds beter begrijpen. Ook de vragen en termen die door de lokaal gingen kon ik beter volgen. Ik merkte ook dat ik mijn achterstand begon in te lopen.
 
 ### Waar had ik moeite mee?
+Waar ik dan wel weer moeite mee had was weer de volgende stap zetten, ik begon net alles op een rijtje te krijgen en ik kreeg weer bakken vol informatie om de oren, waardoor ik weer een beetje overspoeld werd. De stof was dan wel redelijk te begrijpen, maar om dit dan weer gelijk zelf te gebruiken was een behoorlijke drempel.
 
 ## Week 4
 ### Wat heb ik gedaan?
+In deze week ben ik alles aan het maken, afmaken en afronden. Zowel de site als de wiki. Onderdelen die ik nog niet had nog toevoegen en maken.
 
 ### Wat ging er goed?
+Ik merkte deze week dat er minder stof werd behandeld wat fijn was zodat ik mij meer kon focussen op het eindresultaat. Doorzettingsvermogen is het woord dat deze week centraal staat. Zowel in de zin van het afronden van de opdracht als het fixen van mijn code. Ik ben trots hoe ik deze mijzelf heb zien werken en hoe het product toch is geworden.
 
 ### Waar had ik moeite mee?
-
+Ik had op bepaalde punten tijdens het coderen gewoon simpelweg geen idee waar ik het moest zoeken of waar ik fout zat. Ik had hierdoor meerdere malen dat ik ruim 5 uur aan een bezig was om het te proberen te fixen. Hierdoor kwam ik echt in een chagrijnige stemming. Ik werd er af en toe echt helemaal kierewiet van. Toch gaf ik niet op waardoor het na een pauze en opnieuw ernaar kijken lukte.
 
 
 
