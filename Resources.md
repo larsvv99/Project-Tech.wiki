@@ -6,6 +6,7 @@
 * https://developer.mozilla.org/en-US/docs/Web/API/Local_Font_Access_API
 * https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API
 * https://www.themealdb.com/api.php?ref=apilist.fun
+* https://www.florin-pop.com/blog/2019/09/random-meal-generator/
 
 ## Audience
 
