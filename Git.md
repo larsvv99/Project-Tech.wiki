@@ -1,14 +1,14 @@
-# Hoe schrijf je een Git commit bericht?
+## Hoe schrijf je een Git commit bericht?
 
-## Waarom is het schrijven van duidelijke commit berichten zo belangrijk?
+### Waarom is het schrijven van duidelijke commit berichten zo belangrijk?
 
 De reden waarom je goed Git commit berichten schrijft is zodat je andere developers en jezelf context geeft over de wijzigingen die je hebt gedaan. Als dit ongestructureerd en inconsistent wordt gedaan wordt het een rommeltje en kan je niet meer goed achterhalen waar of door wie het is misgegaan. Een goede log is dus heel handig. Je hebt verschillende commands om info over commits te achterhalen. 
 
-## Afspraken
+### Afspraken
 
 Zodra je met git werkt moeten er afspraken gemaakt worden over hoe je een commit bericht schrijft. Deze afspraken kun je onderverdelen in 3 categorieën: style, content en metadata.
 
-## 7 Regels voor een duidelijke Git commit
+### 7 Regels voor een duidelijke Git commit
 * Onderscheidt het onderwerp van de body met een witregel
 * Limiteer het onderwerp tot 50 karakters
 * Begin het onderwerp met een hoofdletter
@@ -17,7 +17,7 @@ Zodra je met git werkt moeten er afspraken gemaakt worden over hoe je een commit
 * Gebruik tot 72 karakters voor de body
 * Gebruik de body om uit te leggen wat en waarom ipv hoe
 
-# Versiebeheer
+## Versiebeheer
 
 Versie beheer is een van de belangrijkste aspecten tijdens het coderen. Wanneer je dit niet goed bijhoudt en de code plotseling niet meer werkt kan je dus niet terugvallen op een moment wanneer de code nog wel werkte. 
 
