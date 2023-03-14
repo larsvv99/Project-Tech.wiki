@@ -1,5 +1,5 @@
 # Concept
-* [Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept-%F0%9F%92%A1) 💡
+* [Ideas and concept](https://github.com/larsvv99/Project-Tech/wiki/Concept) 💡
 * [Target Audience](https://github.com/larsvv99/Project-Tech/wiki/Audience) 👬
 * [Job stories](https://github.com/larsvv99/Project-Tech/wiki/Story) 📖
 * [Requirements](https://github.com/larsvv99/Project-Tech/wiki/Concept#requirements) 🛠️
