@@ -51,6 +51,7 @@
 * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 ## Structure
 * https://www.scaler.com/topics/javascript/client-side-scripting-and-server-side-scripting/
+* https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
 ## Templating
 * https://github.com/pugjs/pug
 * https://www.youtube.com/watch?v=CBzzqqhNjjs&t=294s
