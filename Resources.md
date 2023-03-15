@@ -23,7 +23,8 @@ https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593
 ## Design
 
 ## Enhancement
-
+https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+https://en.wikipedia.org/wiki/Progressive_enhancement
 ## Feedback
 https://toetsrevolutie.nl/?p=921
 
