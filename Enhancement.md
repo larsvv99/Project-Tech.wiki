@@ -20,7 +20,7 @@ Progressive enhancement op ons gebied wilt eigelijk zeggen dat een applicatie we
 ## Progressive enhancement Fooduo
 <img width="33%" alt="Scherm­afbeelding 2023-03-15 om 21 16 15" src="https://user-images.githubusercontent.com/112852815/225433017-2131de6d-28dc-44a8-b580-6c1007c88ec4.png">
 <img width="33%" alt="Scherm­afbeelding 2023-03-15 om 21 15 17" src="https://user-images.githubusercontent.com/112852815/225433037-e4a15879-4e50-41eb-bf52-00313ea9526c.png">
-<img width="494" alt="Scherm­afbeelding 2023-03-15 om 21 35 24" src="https://user-images.githubusercontent.com/112852815/225435878-adab14a5-52b5-4a9a-b51c-0a7d4c789187.png">
+<img width="33%" alt="Scherm­afbeelding 2023-03-15 om 21 35 24" src="https://user-images.githubusercontent.com/112852815/225435878-adab14a5-52b5-4a9a-b51c-0a7d4c789187.png">
 
 
 
