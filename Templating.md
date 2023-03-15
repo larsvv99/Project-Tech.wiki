@@ -27,12 +27,12 @@ Dan wordt er op de plek van `h1` Hallo dit is het bericht toegepast.
 **Voor- en nadelen**
 
 Voordelen:
-* Het is een zeer uitgebreide templating engine, die een hoop functies biedt.
-* PUG heeft een simpele syntax, waardoor het gemakkelijk te leren is.
+* Uitgebreide templating engine (veel functies)
+* Simpele syntax (gemakkelijk te leren)
 
 Nadelen:
-* De syntax van PUG kan in het begin wennen zijn, omdat deze nogal anders is dan bijvoorbeeld HTML.
-* PUG is niet zo populair als sommige andere templating engines, waardoor het lastiger kan zijn om hulp te vinden als je ergens vastloopt.
+* Onwennig in gebruik
+* Wordt niet veel gebruikt
 
 ### EJS
 Ten opzichte van Pug wordt EJS gewoon geschreven in een .ejs-bestand in dit bestand kun je html met ejs code combineren. Om ejs te kunnen schrijven gebruik je de volgende karakters om dat aan te duiden: `<%= %>`. Dit vind ik ten opzichte veel duidelijker dan Pug je hebt hierin duidelijke regels om ejs te kunnen coderen en je blijft in 1 document werken.
@@ -53,13 +53,14 @@ Verschillende features van ejs
 **Voor- en nadelen**
 Voordelen:
 
-* EJS is gemakkelijk te leren, omdat het een syntax heeft die lijkt op die van HTML.
-* EJS is erg populair, waardoor er veel documentatie en hulp te vinden is.
-* Het is een snelle templating engine, waardoor je webpagina's snel kunnen laden.
+* Gemakkelijk te leren
+* Populair en dus veel documentatie
+* Snelle templating engine
+
 Nadelen:
 
-* EJS is minder uitgebreid dan sommige andere templating engines.
-* De syntax van EJS kan soms verwarrend zijn, vooral als je nog niet bekend bent met JavaScript.
+* Niet zo uitgebreid
+* Syntax kan verwarrend zijn
 
 ### (Express) HBS
 In vergelijking tot ejs maakt hbs gebruik van dubbele accolades om de hbs code in te schrijven. In plaats van `<%= %>` is het bij hbs `{{ }}` en het bestandstype is .hbs.
@@ -70,12 +71,11 @@ Partials die je gebruikt van je directory zijn gebaseerd op de bestandsnaam, bij
 **Voor- en nadelen**
 
 Voordelen:
-* Handlebars heeft een syntax die gemakkelijk te leren is.
-* De engine biedt veel flexibiliteit en uitbreidbaarheid, zodat je er veel mee kunt doen.
+* Gemakkelijk te leren
+* Flexibel en uitbreidbaar
 
 Nadelen:
-* Handlebars heeft minder functies dan sommige andere templating engines.
-* De syntax van Handlebars is soms wat beperkend, omdat je niet veel ingewikkelde logica kunt gebruiken in de templates.
+* Weinig functies
 
 ## Gekozen templating engine
 Ik vind de manier van coderen in Pug onoverzichtelijk, hierdoor kies ik niet voor Pug ondanks dat het makkelijk te schrijven is. EJS vind ik vergelijkbaar met handlebars, maar handlebars ziet er gemakkelijker uit voor mij.
