@@ -38,7 +38,7 @@ De Local Font Access API geeft toegang tot de gebruikers locale geïnstalleerde 
 
 Deze API is er voor ontworpen zodat enkel de benodigde data nodig is om de problemen op te lossen. Dit is wegens privacy redenen, daarom moet een gebruiker ook toegang geven voor deze API. 
 
-### Themealdb
+### Themealdb random recipe API
 De laatste die API die ik heb onderzocht en misschien van toepassing kan zijn voor mijn concept is Themealdb, deze site beschikt over meerdere soortgelijke API's. Het zijn allerlei gegevens van gerechten en daarbij recepten. Aangezien mijn concept ook te maken heeft met eten, heb ik ook gekozen voor deze API en dan de versie waarbij random gerechten worden gegenereerd. Ik ga met deze API random gerechten ter inspiratie neerzetten op de doorverwijspagina. De manier waarop ik deze API heb aangeroepen is als volgt:
 
 <img width="529" alt="Scherm­afbeelding 2023-03-15 om 01 14 19" src="https://user-images.githubusercontent.com/112852815/225170363-7f2b4500-5230-44ca-a012-fcb476165b72.png">
