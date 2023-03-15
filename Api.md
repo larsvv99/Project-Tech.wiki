@@ -1,5 +1,3 @@
-# API
-
 ## Wat zijn API's?
 API oftewel Application programming interface is een software-interface waardoor 2 applicaties met elkaar kunnen communiceren. Een API is eigenlijk een soort tussenpersoon die constant het doorgeefluik is van informatie.
 
@@ -39,6 +37,19 @@ De Local Font Access API geeft toegang tot de gebruikers locale geïnstalleerde 
 `window.queryLocalFonts()` is de methode die de toegang geeft van een array vol lokaal geïnstalleerde fonts. 
 
 Deze API is er voor ontworpen zodat enkel de benodigde data nodig is om de problemen op te lossen. Dit is wegens privacy redenen, daarom moet een gebruiker ook toegang geven voor deze API. 
+
+### Themealdb
+De laatste die API die ik heb onderzocht en misschien van toepassing kan zijn voor mijn concept is Themealdb, deze site beschikt over meerdere soortgelijke API's. Het zijn allerlei gegevens van gerechten en daarbij recepten. Aangezien mijn concept ook te maken heeft met eten, heb ik ook gekozen voor deze API en dan de versie waarbij random gerechten worden gegenereerd. Ik ga met deze API random gerechten ter inspiratie neerzetten op de doorverwijspagina. De manier waarop ik deze API heb aangeroepen is als volgt:
+`const h4 = document.querySelector('h4');
+
+fetch('https://www.themealdb.com/api/json/v1/1/random.php')
+    .then(response => response.json())
+    .then(data => {
+        console.log(data.meals[0]);
+        h4.innerHTML = data.meals[0].strMeal;
+    });`
+
+
 
 
 
