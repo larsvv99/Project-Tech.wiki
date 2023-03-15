@@ -17,8 +17,5 @@ Progressive enhancement op ons gebied wilt eigelijk zeggen dat een applicatie we
 **Toekomstbestendigheid:** Websites die gebruik maken van progressive enhancement zijn vaak beter bestand tegen toekomstige technologische veranderingen en ontwikkelingen.
 
 
-## Progressive enhancement Fooduo
-
-
 
 
