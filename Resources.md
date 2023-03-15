@@ -19,7 +19,8 @@
 * https://nl.wikipedia.org/wiki/MongoDB
 * https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/#:~:text=Mongoose%20is%20an%20Object%20Data,of%20those%20objects%20in%20MongoDB.
 ## Deployment
-
+* https://www.w3schools.com/nodejs/nodejs_intro.asp
+* https://nodemon.io/
 ## Design
 
 ## Enhancement
