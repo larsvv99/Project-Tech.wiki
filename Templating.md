@@ -27,12 +27,10 @@ Dan wordt er op de plek van `h1` Hallo dit is het bericht toegepast.
 **Voor- en nadelen**
 
 Voordelen:
-
 * Het is een zeer uitgebreide templating engine, die een hoop functies biedt.
 * PUG heeft een simpele syntax, waardoor het gemakkelijk te leren is.
 
 Nadelen:
-
 * De syntax van PUG kan in het begin wennen zijn, omdat deze nogal anders is dan bijvoorbeeld HTML.
 * PUG is niet zo populair als sommige andere templating engines, waardoor het lastiger kan zijn om hulp te vinden als je ergens vastloopt.
 
@@ -53,13 +51,11 @@ Verschillende features van ejs
 * Complies with the [Express](http://expressjs.com/) view system
 
 **Voor- en nadelen**
-
 Voordelen:
 
 * EJS is gemakkelijk te leren, omdat het een syntax heeft die lijkt op die van HTML.
 * EJS is erg populair, waardoor er veel documentatie en hulp te vinden is.
 * Het is een snelle templating engine, waardoor je webpagina's snel kunnen laden.
-
 Nadelen:
 
 * EJS is minder uitgebreid dan sommige andere templating engines.
@@ -74,12 +70,10 @@ Partials die je gebruikt van je directory zijn gebaseerd op de bestandsnaam, bij
 **Voor- en nadelen**
 
 Voordelen:
-
 * Handlebars heeft een syntax die gemakkelijk te leren is.
 * De engine biedt veel flexibiliteit en uitbreidbaarheid, zodat je er veel mee kunt doen.
 
 Nadelen:
-
 * Handlebars heeft minder functies dan sommige andere templating engines.
 * De syntax van Handlebars is soms wat beperkend, omdat je niet veel ingewikkelde logica kunt gebruiken in de templates.
 
