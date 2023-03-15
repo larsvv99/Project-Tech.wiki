@@ -8,6 +8,7 @@ Progressive enhancement is belangrijk omdat het een ontwerp- en ontwikkelingsben
 
 Progressive enhancement op ons gebied wilt eigelijk zeggen dat een applicatie werkend is voor alle apparaten, maar dat er verschil zit in efficiëntie of design. Oftewel de applicatie doet het ook nog op een hele oude telefoon, maar bijvoorbeeld zonder design en wat anders dan op de allernieuwste laptop. De afbeelding demonstreert dit in de vorm van een taart overal is een taart te zien maar op welke manier hangt af van wat er mogelijk is. De eerste taart kan bijvoorbeeld alleen HTML voorstellen, de tweede taart HTML/CSS en de derde taart HTML, CSS en Javascript.
 
+
 ### Voordelen
 
 **Toegankelijkheid:** Door te beginnen met de basisversie van de website, is deze toegankelijk voor een zo breed mogelijk publiek, inclusief gebruikers met beperkingen zoals slechtziendheid, doofheid of beperkte mobiliteit.
