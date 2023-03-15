@@ -12,3 +12,14 @@ Wanneer er geen route wordt gevonden wordt de gebruiker geleid naar een 404 pagi
 
 ![image](https://user-images.githubusercontent.com/112852815/225160031-7bbd8287-456d-4168-9302-f305e103ab45.png)
 
+## ES6
+`var`, `let`, and `const` zijn allemaal manieren om variabelen te declareren in ES6, de nieuwste versie van JavaScript.
+
+`var` werd gebruikt om variabelen te declareren in eerdere versies van JavaScript. Een variabele die gedeclareerd is met `var` kan op elk moment in de functie waarin deze is gedeclareerd, opnieuw worden toegewezen. Het bereik van een variabele gedeclareerd met var is functioneel, wat betekent dat deze beschikbaar is binnen de functie waarin deze is gedeclareerd en eventuele ingesloten functies.
+
+`let` werd geïntroduceerd in ES6 en werkt net als `var`, maar heeft een block scope. Dit betekent dat een variabele gedeclareerd met `let` alleen beschikbaar is binnen de blokken waarin deze is gedeclareerd (bijvoorbeeld binnen een for-lus of if-verklaring). `let` variabelen kunnen opnieuw worden toegewezen binnen hun blok.
+
+`const` is ook geïntroduceerd in ES6 en werkt op dezelfde manier als `let`, maar kan niet opnieuw worden toegewezen. Dit betekent dat de waarde van een `const` variabele niet kan worden gewijzigd nadat deze is toegewezen. Een `const` variabele moet altijd worden geïnitialiseerd wanneer deze wordt gedeclareerd.
+
+Over het algemeen wordt aanbevolen om `let` of `const` te gebruiken in plaats van `var`, omdat ze een duidelijkere bereik hebben en daardoor minder bugs kunnen veroorzaken. Daarnaast helpt `const` bij het bevorderen van en het voorkomen van onbedoelde wijzigingen in variabelen.
+
